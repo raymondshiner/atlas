@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Privacy policy · Atlas</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --accent: #baff65;
+        --line: #30343c;
+        --muted: #bac0cd;
+        background: #0c0e13;
+        color: #f5f6f9;
+        font:
+          17px/1.65 system-ui,
+          sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+      }
+      .bar,
+      main {
+        width: min(1080px, 90%);
+        margin: auto;
+      }
+      .bar,
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .bar {
+        height: 76px;
+        font-size: 14px;
+      }
+      .brand {
+        color: white;
+        font-weight: 800;
+        font-size: 26px;
+        letter-spacing: -1px;
+        gap: 9px;
+      }
+      .brand svg {
+        width: 34px;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 4px;
+      }
+      nav a,
+      .brand {
+        text-decoration: none;
+      }
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+      main {
+        padding: 56px 0 80px;
+      }
+      .tag {
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 12px;
+        font-weight: 750;
+      }
+      h1,
+      h2 {
+        letter-spacing: -0.04em;
+        line-height: 1.15;
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(38px, 6vw, 64px);
+        margin: 14px 0 20px;
+      }
+      h2 {
+        font-size: 26px;
+        margin-bottom: 16px;
+      }
+      p,
+      li {
+        color: var(--muted);
+      }
+      p {
+        margin: 12px 0;
+      }
+      strong {
+        color: #fff;
+      }
+      .lead {
+        font-size: 20px;
+        max-width: 740px;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: 220px minmax(0, 735px);
+        gap: 7%;
+        margin-top: 46px;
+      }
+      nav {
+        position: sticky;
+        top: 26px;
+        align-self: start;
+        border-left: 2px solid var(--line);
+        padding-left: 18px;
+        font-size: 15px;
+      }
+      nav a {
+        display: block;
+        color: var(--muted);
+        padding: 6px 0;
+      }
+      nav a:hover,
+      nav a:focus {
+        color: var(--accent);
+      }
+      section {
+        scroll-margin-top: 22px;
+        padding: 32px 0;
+        border-top: 1px solid var(--line);
+      }
+      section:first-child {
+        padding-top: 0;
+        border: 0;
+      }
+      li {
+        margin-bottom: 12px;
+      }
+      ul {
+        padding-left: 22px;
+      }
+      li::marker {
+        color: var(--accent);
+      }
+      aside {
+        background: #1c231b;
+        border-left: 3px solid var(--accent);
+        padding: 16px 20px;
+        border-radius: 0 12px 12px 0;
+        margin-top: 22px;
+        color: #e6f6d7;
+      }
+      @media (max-width: 800px) {
+        .layout {
+          display: block;
+          margin-top: 25px;
+        }
+        nav {
+          position: static;
+          margin-bottom: 32px;
+          display: flex;
+          gap: 5px 18px;
+          flex-wrap: wrap;
+        }
+        main {
+          padding: 32px 0;
+        }
+        .bar {
+          height: 64px;
+        }
+        .lead {
+          font-size: 18px;
+        }
+        h2 {
+          font-size: 23px;
+        }
+        section {
+          padding: 24px 0;
+        }
+      }
+      @media print {
+        * {
+          color: black !important;
+          background: white !important;
+        }
+        nav,
+        header {
+          display: none;
+        }
+        .layout {
+          display: block;
+        }
+        section {
+          break-inside: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <a class="brand" href="/"
+          ><svg viewBox="0 0 48 48" aria-hidden="true">
+            <path
+              fill="#baff65"
+              d="M3 41 21 7h7L11 41zm13 0 7-14 5 9h5l-7-14 5-9 15 28z"
+            /></svg
+          >Atlas</a
+        ><a href="/">Back to Atlas</a>
+      </div>
+    </header>
+    <main id="top">
+      <div class="tag">Draft for review · Not yet in effect</div>
+      <h1>Privacy policy</h1>
+      <p class="lead">
+        You can track media without an account. Sign in to sync your library
+        across devices. Your profile starts private, and you choose whether to
+        share it.
+      </p>
+      <div class="layout">
+        <nav aria-label="On this page">
+          <a href="#library">Your library</a><a href="#google">Google sign-in</a
+          ><a href="#sharing">Profiles and friends</a
+          ><a href="#services">Connected services</a
+          ><a href="#retention">Storage and deletion</a
+          ><a href="#contact">Privacy requests</a>
+        </nav>
+        <article>
+          <section id="library">
+            <h2>Where your library lives</h2>
+            <p>
+              <strong>As a guest,</strong> Atlas saves your library and feed
+              subscriptions in this browser’s local storage. Anyone using the
+              same browser profile on this device may be able to read them.
+              Searches, feed requests and artwork still use online services.
+            </p>
+            <p>
+              <strong>When you sign in,</strong> Atlas stores your handle,
+              profile visibility, library, subscriptions and friend connections
+              on Cloudflare D1. These records let Atlas sync your changes,
+              prevent conflicting saves and show you incoming requests.
+            </p>
+            <p>
+              Your library can include titles, catalog IDs, artwork URLs,
+              ratings, hearts, status, progress, owned formats and platforms,
+              and notes in sections you create.
+            </p>
+            <aside>
+              Importing guest items copies missing titles and subscriptions into
+              your account. The guest copy stays on this device, even after
+              sign-out.
+            </aside>
+          </section>
+          <section id="google">
+            <h2>What Atlas receives from Google</h2>
+            <p>
+              Opening the sign-in panel loads Google’s sign-in service. If you
+              sign in, Google sends a signed ID token that may include your
+              name, email address and profile picture. Atlas verifies it and
+              stores your Google account identifier to recognize you on future
+              visits.
+            </p>
+            <p>
+              Atlas uses this identifier for your account and sessions. It does
+              not save the token, name, email address or Google photo in its
+              account database or publish your Google identifier. Atlas does not
+              request access to Gmail, Drive or Contacts.
+            </p>
+            <p>
+              Atlas sets a secure, HTTP-only session cookie for up to 30 days.
+              The server stores a hash of the session token, your account
+              identifier and an expiration time. Signing out ends the current
+              session. Other devices may remain signed in.
+            </p>
+          </section>
+          <section id="sharing">
+            <h2>Who can see your activity</h2>
+            <p>
+              Turn on <strong>Public profile and RSS</strong> in your account to
+              make your handle searchable. Anyone, including people without an
+              account, can then view your library.
+            </p>
+            <ul>
+              <li>
+                <strong>Public profile</strong> includes your handle, titles,
+                media types, catalog IDs, years, creators, cover URLs, ratings,
+                hearts and statuses.
+              </li>
+              <li>
+                <strong>Public RSS feed</strong> includes your handle, a profile
+                link, item IDs, titles, statuses and ratings. Readers can keep
+                copies.
+              </li>
+              <li>
+                <strong>Private details</strong> include your progress,
+                ownership, platforms, notes and subscriptions. Atlas leaves
+                these out of your public profile and feed.
+              </li>
+            </ul>
+            <p>
+              Friend requests show the participants’ handles and request status
+              to each other. Accepting a request does not unlock private
+              information. You can cancel, decline or remove a connection.
+            </p>
+            <p>
+              Turning sharing off removes your profile from public search and
+              stops public access to your profile and RSS feed. It does not
+              remove existing connections or copies others already saved.
+            </p>
+          </section>
+          <section id="services">
+            <h2>When information leaves Atlas</h2>
+            <ul>
+              <li>
+                <strong>Hosting.</strong> Cloudflare delivers the site, runs the
+                API and hosts the database. It processes network information
+                such as your IP address, browser headers and requested URLs.
+                URLs can include search terms, profile handles or feed
+                addresses. To limit excessive requests, Atlas uses a hash of
+                your IP address and, for account changes, a hash of your account
+                identifier as Cloudflare rate-limit keys.
+              </li>
+              <li>
+                <strong>Catalogs.</strong> Atlas sends searches or title
+                identifiers to Cinemeta, Steam, Open Library, Apple or Deezer to
+                retrieve metadata. Searching all categories can send the same
+                query to several providers. Pasting a supported Spotify link
+                sends the media link to Spotify to retrieve its title and
+                artwork.
+              </li>
+              <li>
+                <strong>Images.</strong> Your browser requests artwork directly
+                from image hosts, including hosts chosen by other users. They
+                can receive your IP address, browser information and the
+                requested image URL.
+              </li>
+              <li>
+                <strong>Subscriptions.</strong> Atlas requests RSS or Atom feeds
+                from their publishers when you subscribe or open Feeds. The
+                publisher receives the requested feed URL. Atlas stores the
+                subscription address, not an archive of the articles.
+              </li>
+              <li>
+                <strong>External links.</strong> Opening a title on JustWatch,
+                Steam, Spotify or Open Library can send its title, creator or
+                identifier to that service. Feed links take you to the
+                publisher. Those services apply their own privacy policies.
+              </li>
+            </ul>
+            <aside>
+              Use public feed and cover URLs. A private link can contain a
+              password-like access token. A custom cover URL becomes visible to
+              everyone if you share your profile.
+            </aside>
+          </section>
+          <section id="retention">
+            <h2>How to remove information</h2>
+            <p>
+              <strong>On this device,</strong> remove individual titles and
+              feeds or clear Atlas site data in your browser to erase the guest
+              library. Clearing site data also signs you out here. It does not
+              delete synced records.
+            </p>
+            <p>
+              <strong>In your account,</strong> edit or remove titles and notes,
+              unsubscribe from feeds and remove connections. These changes
+              update the active database. Delete any separate guest copies too.
+            </p>
+            <p>
+              Atlas has no automatic expiration for accounts or libraries.
+              Signing out deletes the current session record. Expired sessions
+              stop working immediately. Atlas clears expired session records
+              when someone next signs in successfully. Revoking access in your
+              <a
+                href="https://myaccount.google.com/connections"
+                rel="noreferrer"
+                >Google Account</a
+              >
+              does not erase your Atlas data.
+            </p>
+          </section>
+          <section id="contact">
+            <h2>Privacy requests</h2>
+            <p>
+              <strong>To delete your account,</strong> open your handle in
+              Atlas, select <strong>Delete account</strong>, type your full
+              handle including the @ sign, then select
+              <strong>Permanently delete account</strong>. This cannot be
+              undone.
+            </p>
+            <p>
+              Atlas removes your profile and Google identifier, synced library
+              and notes, feed subscriptions, friendships, requests and all
+              sessions from the active database. Your public profile and RSS
+              feed stop working. Someone else can claim the same handle and
+              reuse those URLs.
+            </p>
+            <p>
+              Deletion leaves your Google account, separate guest libraries and
+              copies other people saved intact. Backups or infrastructure logs
+              may retain data after deletion.
+            </p>
+            <aside>
+              <strong>Review pending.</strong> Before publication, identify the
+              operator, add a monitored contact for privacy and account deletion
+              requests, and confirm retention periods for infrastructure logs
+              and backups.
+            </aside>
+          </section>
+          <a href="#top">Back to top ↑</a>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>

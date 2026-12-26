@@ -1,0 +1,30 @@
+{
+  "name": "atlas",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-05-01",
+  "no_bundle": true,
+  "workers_dev": false,
+  "ratelimits": [
+    { "name": "API_LIMIT", "namespace_id": "YOUR_RATELIMIT_NAMESPACE_01", "simple": { "limit": 240, "period": 60 } },
+    { "name": "LOGIN_LIMIT", "namespace_id": "YOUR_RATELIMIT_NAMESPACE_02", "simple": { "limit": 12, "period": 60 } },
+    { "name": "FEED_LIMIT", "namespace_id": "YOUR_RATELIMIT_NAMESPACE_03", "simple": { "limit": 60, "period": 60 } },
+    { "name": "WRITE_LIMIT", "namespace_id": "YOUR_RATELIMIT_NAMESPACE_04", "simple": { "limit": 60, "period": 60 } },
+    { "name": "DELETE_LIMIT", "namespace_id": "YOUR_RATELIMIT_NAMESPACE_05", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "vars": {
+    "GOOGLE": "YOUR_GOOGLE_OAUTH_WEB_CLIENT_ID.apps.googleusercontent.com"
+  },
+  "routes": [
+    {
+      "pattern": "your-domain.example.com",
+      "custom_domain": true
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "atlas-library",
+      "database_id": "YOUR_D1_DATABASE_ID"
+    }
+  ]
+}
